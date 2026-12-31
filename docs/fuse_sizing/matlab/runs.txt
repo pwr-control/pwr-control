@@ -1,0 +1,14 @@
+% Simscape, MATLAB R2026b: model and largest fault of fuse_example.m, with one change at a time
+% case, melting time [ms], end of the arc [ms], current at the melting [kA], total I2t [1000 A^2*s]
+variable-step  4.9667  8.8672  19.037  977.77
+step-1us       4.967   8.868   19.031  977.56
+step-10us      4.970   8.880   18.984  976.06
+step-20us      4.980   8.900   18.969  979.25
+step-50us      5.000   8.950   18.869  981.55
+angle-30       3.7365  7.4060  19.206  951.68
+angle-60       3.2654  6.2434  19.043  834.12
+angle-90       3.5552  5.4689  17.105  647.49
+FX-900         4.6101  8.4483  17.015  731.58
+FX-1100        5.3427  9.2833  21.128  1278.09
+I0-816         4.6070  8.4582  17.003  732.36
+curve          4.5126  9.0234  16.466  798.45
